@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{r}from"./VGrid-BjulKKBO.js";import{F as o,x as t,j as a}from"./index-JqECCSut.js";const c={},s={class:"pending-redirect",role:"status","aria-label":"Loading"};function n(i,d){return t(),o("div",s,[a(r,{indeterminate:"",color:"primary"})])}const p=e(c,[["render",n],["__scopeId","data-v-8bb4f281"]]);export{p as P};

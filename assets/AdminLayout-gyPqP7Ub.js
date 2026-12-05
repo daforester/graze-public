@@ -1,0 +1,1 @@
+import{k as t,v as r,N as n,x as s,Q as a}from"./index-JqECCSut.js";import{p as c}from"./performLoginCheck-B3vVHH2L.js";const f=t({__name:"AdminLayout",setup(p){const e=a();return c(e),(m,u)=>{const o=n("RouterView");return s(),r(o)}}});export{f as default};

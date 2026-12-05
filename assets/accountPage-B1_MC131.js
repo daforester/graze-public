@@ -1,0 +1,1 @@
+import{b4 as r,S as a,b6 as e}from"./index-JqECCSut.js";const i=async(n,o="")=>{const c=r();if(!c)return"";try{const t=await a().catch(()=>{});return e(n,(t==null?void 0:t.ClientID)||"",o)||c}catch(t){return console.error(t),c}};export{i as A};
