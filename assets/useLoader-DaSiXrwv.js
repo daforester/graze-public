@@ -1,0 +1,1 @@
+import{l as e,ay as o,A as f}from"./index-Xg_twAln.js";function v(t,l){const r=e(l.empty),u=e(!0),a=e(null),s=e(!1);async function i(){try{r.value=await t(),a.value=null,s.value=!1}catch(n){o(n)?(r.value=l.empty,s.value=!0,a.value=null):a.value=f(n,l.errorMessage)}finally{u.value=!1}}return{data:r,loading:u,error:a,missing:s,load:i}}export{v as u};
