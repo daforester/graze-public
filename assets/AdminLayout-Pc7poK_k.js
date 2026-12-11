@@ -1,0 +1,1 @@
+import{e as t,L as r,W as n,o as s,Y as a}from"./index-CbMFk0hO.js";import{p as c}from"./performLoginCheck-CnDGJ14A.js";const f=t({__name:"AdminLayout",setup(p){const e=a();return c(e),(m,u)=>{const o=n("RouterView");return s(),r(o)}}});export{f as default};
