@@ -1,0 +1,1 @@
+import"./index-BBjQFYON.js";import{p as e}from"./days-qSgaQg-w.js";const n=o=>{const t=typeof o=="string"?new Date(o):o;return`${t.getFullYear()}-${e(t.getMonth()+1)}-${e(t.getDate())} @ ${e(t.getHours())}:${e(t.getMinutes())}:${e(t.getSeconds())}`};export{n as f};
