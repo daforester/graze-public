@@ -1,0 +1,1 @@
+import{I as n,aG as r,aF as c}from"./index-DMqH7qdG.js";async function p(t,a,e=0,o=20){const{data:s}=await n.get(r(t,"/attendees"),{params:{q:a,offset:e,limit:o}});return{attendees:s?.attendees??[],total:s?.total??0}}async function i(t,a){const{data:e}=await n.post(c(t,"/attendees/lookup"),a);return e}export{i as l,p as s};
