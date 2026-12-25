@@ -1,0 +1,1 @@
+const e=Object.freeze([{name:"Purple",value:"#6b3fb8"},{name:"Blue",value:"#2e6fb8"},{name:"Teal",value:"#1f8a8a"},{name:"Green",value:"#3f8f4f"},{name:"Mustard",value:"#9a7b12"},{name:"Orange",value:"#c2682a"},{name:"Raspberry",value:"#b83f5c"},{name:"Grey",value:"#7a7a8c"}]);export{e as T};

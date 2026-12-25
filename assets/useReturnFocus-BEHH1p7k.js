@@ -1,0 +1,1 @@
+import{bm as o,al as l}from"./index-DSR7-FCv.js";function a(c){let t=null;o(c,async u=>{if(u){const n=document.activeElement;t=n===document.body?null:n;return}const e=t;t=null,await l(),e!=null&&e.isConnected&&e.focus({preventScroll:!0})},{flush:"sync",immediate:!0})}export{a as u};
