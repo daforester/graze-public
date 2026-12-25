@@ -1,0 +1,1 @@
+import{w as o,x as s}from"./index-CKf_xBjw.js";function l(c){let t=null;o(c,async u=>{if(u){const n=document.activeElement;t=n===document.body?null:n;return}const e=t;t=null,await s(),e!=null&&e.isConnected&&e.focus({preventScroll:!0})},{flush:"sync",immediate:!0})}export{l as u};
