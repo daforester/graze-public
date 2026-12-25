@@ -1,0 +1,1 @@
+import{I as s,by as r,bn as c}from"./index-DBxMWm0d.js";async function p(t,a,e=0,o=20){const{data:n}=await s.get(r(t,"/attendees"),{params:{q:a,offset:e,limit:o}});return{attendees:n?.attendees??[],total:n?.total??0}}async function i(t,a){const{data:e}=await s.post(c(t,"/attendees/lookup"),a);return e}export{i as l,p as s};
