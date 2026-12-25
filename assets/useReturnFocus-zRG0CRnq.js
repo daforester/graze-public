@@ -1,0 +1,1 @@
+import{y as o,z as s}from"./index-BzBiPbQi.js";function l(c){let t=null;o(c,async u=>{if(u){const n=document.activeElement;t=n===document.body?null:n;return}const e=t;t=null,await s(),e!=null&&e.isConnected&&e.focus({preventScroll:!0})},{flush:"sync",immediate:!0})}export{l as u};
