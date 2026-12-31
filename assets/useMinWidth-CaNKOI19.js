@@ -1,0 +1,1 @@
+import{aP as i,ax as r}from"./index-H4P3r7yl.js";function c(o){const e=window.matchMedia(`(min-width: ${o}px)`),n=i(e.matches),t=a=>{n.value=a.matches};return e.addEventListener("change",t),r(()=>e.removeEventListener("change",t)),n}export{c as u};

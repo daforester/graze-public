@@ -1,0 +1,1 @@
+import{ax as a,aP as o}from"./index-H4P3r7yl.js";function r(e,n){const t=setInterval(()=>{document.hidden||n()},e);a(()=>clearInterval(t))}function u(){const e=o(new Date);return r(6e4,()=>{e.value=new Date}),e}export{u as a,r as u};

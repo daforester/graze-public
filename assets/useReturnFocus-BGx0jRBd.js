@@ -1,0 +1,1 @@
+import{bD as o,ap as s}from"./index-H4P3r7yl.js";function i(c){let t=null;o(c,async u=>{if(u){const n=document.activeElement;t=n===document.body?null:n;return}const e=t;t=null,await s(),e!=null&&e.isConnected&&e.focus({preventScroll:!0})},{flush:"sync",immediate:!0})}export{i as u};

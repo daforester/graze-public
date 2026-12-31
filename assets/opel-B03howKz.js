@@ -1,0 +1,1 @@
+const n=[{value:1,title:"Running normally"},{value:2,title:"Under some pressure"},{value:3,title:"Under heavy pressure"},{value:4,title:"Unable to cope without help"}],a=t=>{var e;return((e=n.find(l=>l.value===t))==null?void 0:e.title)??""};export{n as O,a as o};
