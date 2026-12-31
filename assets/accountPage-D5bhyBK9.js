@@ -1,0 +1,1 @@
+import{by as r,S as a,bA as e}from"./index-6_fR5sdr.js";const i=async(n,o="")=>{const c=r();if(!c)return"";try{const t=await a().catch(()=>{});return e(n,(t==null?void 0:t.ClientID)||"",o)||c}catch(t){return console.error(t),c}};export{i as A};
