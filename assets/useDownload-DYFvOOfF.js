@@ -1,0 +1,1 @@
+import{B as i,p as f,a8 as u}from"./index-2G6V-pOu.js";import{s as d}from"./files-Cy1WurAJ.js";function m(){const a=u(),o=f(null);async function l(e,r,t="The file could not be downloaded"){o.value=e;try{const{blob:n,filename:s}=await r();d(n,s)}catch(n){a.error(i(n,t))}finally{o.value=null}}return{downloading:o,download:l}}export{m as u};
